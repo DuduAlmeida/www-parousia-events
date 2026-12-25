@@ -1,10 +1,11 @@
 {
   "events": [
     {
-      "title": "Somos ❄️ Nevasca no ↗️ MARANATASP",
-      "tag": "Maranata",
-      "when": "09/07/2026 09:00",
-      "image": "https://raw.githubusercontent.com/DuduAlmeida/www-parousia-events/main/banners/Maranata.png"
+      "title": "Feliz Natal e 2027",
+      "tag": "Natal",
+      "when": "01/01/2027 00:00",
+      "description": "Que Deus abençoe a todos!",
+      "image": "https://raw.githubusercontent.com/DuduAlmeida/www-parousia-events/main/banners/Feliz%20Natal%20e%202027.png"
     }
   ]
 }
